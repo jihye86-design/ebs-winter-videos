@@ -1,6 +1,6 @@
 // 겨울방학 EBS 영상 모음 서비스 워커
-// 캐시 버전: v2 (2027-01-02 — 보기 링크 새 창 열기·외부 링크 가로채기 제거 반영)
-const CACHE_NAME = 'ebs-winter-videos-v2';
+// 캐시 버전: v3 (2027-01-02 — EBS 재생 링크를 유튜브 풀영상·합본 시점 링크로 전수 교체)
+const CACHE_NAME = 'ebs-winter-videos-v3';
 const APP_SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
